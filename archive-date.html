@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tra cứu theo ngày - Khám phá Vũ trụ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="header"></header>
+
+  <main class="container">
+    <h1>Tra cứu ảnh thiên văn theo ngày</h1>
+    <form id="dateForm" class="toolbar">
+      <button type="button" id="prevDay" class="secondary">&laquo; Hôm trước</button>
+      <input type="date" id="date" min="1995-06-16" required>
+      <button type="submit">Xem ảnh</button>
+      <button type="button" id="nextDay" class="secondary">Hôm sau &raquo;</button>
+      <button type="button" id="randomDay" class="secondary">Ngày ngẫu nhiên</button>
+    </form>
+    <p id="message" class="message">Chọn một ngày từ 16/06/1995 đến nay.</p>
+    <article id="apod" class="card detail"></article>
+  </main>
+
+  <footer>Bài tập Lập trình Web · Dữ liệu từ NASA</footer>
+
+  <!-- Firebase (bản compat, nhúng bằng CDN) -->
+  <script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore-compat.js"></script>
+  <script src="js/firebase-config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/archive.js"></script>
+</body>
+</html>

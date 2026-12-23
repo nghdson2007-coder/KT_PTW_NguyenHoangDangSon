@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng nhập - Khám phá Vũ trụ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="header"></header>
+
+  <main class="container">
+    <form id="form" class="card form" novalidate>
+      <h1>Đăng nhập</h1>
+      <label for="email">Email</label>
+      <input type="email" id="email" required>
+      <label for="password">Mật khẩu</label>
+      <input type="password" id="password" minlength="6" required>
+      <button type="submit">Đăng nhập</button>
+      <p id="message" class="message"></p>
+      <p>Chưa có tài khoản? <a href="register.html">Đăng ký</a></p>
+    </form>
+  </main>
+
+  <footer>Bài tập Lập trình Web · Dữ liệu từ NASA</footer>
+
+  <script src="js/firebase-config.js"></script>
+  <script src="js/common.js"></script>
+  <script>
+    // Kiểm tra ô còn trống khi bấm nút (chỉ làm giao diện, không tạo tài khoản)
+    const fields = [
+      ["email", "Email"],
+      ["password", "Mật khẩu"]
+    ];
+
+    document.getElementById("form").addEventListener("submit", function (event) {
+      event.preventDefault();   // không tải lại trang
+      const missing = [];
+
+      fields.forEach(function (field) {
+        const input = document.getElementById(field[0]);
+        const empty = input.value.trim() === "";
+        input.classList.toggle("invalid", empty);   // viền đỏ ô còn trống
+        if (empty) missing.push(field[1]);
+      });
+
+      if (missing.length > 0) {
+        return showMessage("Bạn chưa điền: " + missing.join(", ") + ".", true);
+      }
+      showMessage("Đã điền đủ thông tin đăng nhập.");
+    });
+  </script>
+</body>
+</html>

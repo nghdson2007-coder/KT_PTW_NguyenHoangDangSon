@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kho ảnh - Khám phá Vũ trụ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="header"></header>
+
+  <main class="container">
+    <h1>Tìm kiếm kho ảnh vũ trụ NASA</h1>
+    <form id="searchForm" class="toolbar">
+      <input type="search" id="keyword" placeholder="Từ khóa tiếng Anh: mars, nebula, apollo..." required>
+      <button type="submit">Tìm kiếm</button>
+    </form>
+    <div id="chips" class="chips">
+      <span>Gợi ý:</span>
+      <button type="button" value="nebula">Tinh vân</button>
+      <button type="button" value="galaxy">Thiên hà</button>
+      <button type="button" value="mars">Sao Hỏa</button>
+      <button type="button" value="moon">Mặt Trăng</button>
+      <button type="button" value="apollo">Apollo</button>
+      <button type="button" value="hubble">Hubble</button>
+    </div>
+    <p id="message" class="message"></p>
+    <div id="results" class="grid"></div>
+    <div class="pager">
+      <button id="prevBtn" class="secondary" hidden>&laquo; Trang trước</button>
+      <span id="pageInfo"></span>
+      <button id="nextBtn" class="secondary" hidden>Trang sau &raquo;</button>
+    </div>
+  </main>
+
+  <footer>Bài tập Lập trình Web · Dữ liệu từ NASA</footer>
+
+  <!-- Firebase (bản compat, nhúng bằng CDN) -->
+  <script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore-compat.js"></script>
+  <script src="js/firebase-config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>

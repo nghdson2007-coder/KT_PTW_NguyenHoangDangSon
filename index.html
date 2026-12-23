@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ảnh hôm nay - Khám phá Vũ trụ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="header"></header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Ảnh thiên văn hôm nay</h1>
+      <p>Mỗi ngày một góc nhìn mới về vũ trụ, kèm giải thích khoa học từ NASA.</p>
+      <div class="actions">
+        <a class="button" href="gallery.html">Tìm ảnh vũ trụ</a>
+        <a class="button secondary" href="archive-date.html">Xem theo ngày</a>
+      </div>
+    </section>
+    <p id="message" class="message loading">Đang tải dữ liệu từ NASA...</p>
+    <article id="apod" class="card detail"></article>
+    <h2 id="recentTitle" class="section" hidden>Những ngày gần đây</h2>
+    <div id="recent" class="grid"></div>
+  </main>
+
+  <footer>Bài tập Lập trình Web · Dữ liệu từ NASA</footer>
+
+  <!-- Firebase (bản compat, nhúng bằng CDN) -->
+  <script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore-compat.js"></script>
+  <script src="js/firebase-config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giới thiệu - Khám phá Vũ trụ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="header"></header>
+
+  <main class="container">
+    <div class="card text">
+      <h1>Giới thiệu nguồn dữ liệu</h1>
+      <p>Website giúp xem ảnh thiên văn mỗi ngày, tìm ảnh vũ trụ theo từ khóa và lưu bộ sưu tập cá nhân kèm ghi chú.</p>
+      <h2>APOD - Astronomy Picture of the Day</h2>
+      <p>Mỗi ngày một ảnh hoặc video về vũ trụ, kèm lời giải thích khoa học. Dữ liệu lấy từ
+        <code>science.nasa.gov/wp-json/wp/v2/apod-basic</code> (không cần API key).
+        Địa chỉ cũ <code>api.nasa.gov/planetary/apod</code> đã ngừng hoạt động.</p>
+      <p><a href="https://science.nasa.gov/apod/" target="_blank" rel="noopener">Trang APOD chính thức</a></p>
+      <h2>NASA Image and Video Library</h2>
+      <p>Kho ảnh công khai của NASA, truy cập qua <code>images-api.nasa.gov</code>.</p>
+      <p><a href="https://images.nasa.gov/" target="_blank" rel="noopener">images.nasa.gov</a></p>
+      <h2>Firebase</h2>
+      <p>Firebase Authentication dùng để đăng ký, đăng nhập. Cloud Firestore lưu bộ sưu tập và ghi chú riêng của từng người dùng.</p>
+      <h2>Lưu ý bản quyền</h2>
+      <p>Một số ảnh APOD thuộc bản quyền của tác giả bên ngoài NASA. Website ghi rõ tên tác giả khi dữ liệu có cung cấp.</p>
+    </div>
+  </main>
+
+  <footer>Bài tập Lập trình Web · Dữ liệu từ NASA</footer>
+
+  <!-- Firebase (bản compat, nhúng bằng CDN) -->
+  <script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore-compat.js"></script>
+  <script src="js/firebase-config.js"></script>
+  <script src="js/common.js"></script>
+</body>
+</html>
